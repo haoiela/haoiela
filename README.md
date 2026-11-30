@@ -1,26 +1,8 @@
 # Hi, I'm Hao 👋🏻 👨🏻‍💻
 
-Computer Science Student  
-Aspiring Cybersecurity Professional  
-C/C++ | Linux | Git | GitHub  
-Chicago, IL
+I'm from Vietnam, currently studying Computer Science at University of Illinois at Chicago. My interest in cybersecurity comes from my desire to understand how computer systems work and help protect people and organizations from cyber threats.
 
-# About Me
-I'm a Computer Science student passionate about cybersecurity and programming. I want to help protect people and organizations from cyber threats.
+Through my coursework, I have gained experience in Python, C, C++, data structures, and computer systems. I'm currently getting to know more about cybersecurity fundamentals and improving my Linux and networking skills.
 
-# Technical Skills
-- **Languages:** C, C++
-- **Operating Systems:** Linux, Windows
-- **Tools:** Git, GitHub, VS Code
-- **Interests:** Cybersecurity, Networking, System Security
-
-# Currently Working On
-- 🛡️ Building my first cybersecurity home lab
-- 🐧 Improving my Linux and networking skills
-- 💻 Strengthening my programming and problem-solving skills
-
-# Goals
-- Gain hands-on cybersecurity experience
-- Build practical security projects
-- Secure a cybersecurity internship
+Thanks for checking out my profile! 
 
