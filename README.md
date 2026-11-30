@@ -1,4 +1,4 @@
-Hi there, I'm Hao 👋🏻👨🏻‍💻
+# Hi, I'm Hao 👋🏻 👨🏻‍💻
 
 Computer Science Student  
 Aspiring Cybersecurity Professional  
