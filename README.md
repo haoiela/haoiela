@@ -1,5 +1,5 @@
 # Hi, I'm Hao 👋🏻 👨🏻‍💻
-<img align="right" src="howie.gif" width="180" alt="Animated coding avatar">
+<img align="right" src="howie.gif.png" width="180" alt="Animated coding avatar">
 
 I'm from Vietnam, currently studying Computer Science at University of Illinois at Chicago. My interest in cybersecurity comes from my desire to understand how computer systems work and help protect people and organizations from cyber threats.
 
