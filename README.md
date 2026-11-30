@@ -6,3 +6,4 @@ Through my coursework, I have gained experience in Python, C, C++, data structur
 
 My goal is to pursue a career in cybersecurity and gain hands-on experience through practical projects and internships. Feel free to explore my projects, and thanks for checking out my profile! 
 
+<img align="right" src="howie.gif" width="180" alt="Animated coding avatar">
